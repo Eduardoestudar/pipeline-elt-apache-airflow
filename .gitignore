@@ -1,0 +1,13 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+.astro              # Adicionado o ponto aqui
+.venv
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+*.pyc               # Ignora arquivos compilados do Python
+.pytest_cache/      # Caso você faça testes no futuro
